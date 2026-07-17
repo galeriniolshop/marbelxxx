@@ -1,0 +1,16 @@
+{
+  "palette": "travertine",
+  "size": 2048,
+  "octaves": 5,
+  "scale": 5,
+  "warp_strength": 1.4,
+  "vein_count": 2,
+  "vein_sharpness": 2.5,
+  "vein_intensity": 0.45,
+  "vein_color": [180, 150, 110],
+  "crystal_intensity": 0.15,
+  "cloud_intensity": 0.3,
+  "quartz_intensity": 0.12,
+  "contrast": 1.0,
+  "brightness": 0.05
+}

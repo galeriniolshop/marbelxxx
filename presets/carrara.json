@@ -1,0 +1,16 @@
+{
+  "palette": "carrara",
+  "size": 2048,
+  "octaves": 6,
+  "scale": 6,
+  "warp_strength": 1.8,
+  "vein_count": 3,
+  "vein_sharpness": 4.0,
+  "vein_intensity": 0.75,
+  "vein_color": [60, 65, 75],
+  "crystal_intensity": 0.1,
+  "cloud_intensity": 0.15,
+  "quartz_intensity": 0.08,
+  "contrast": 1.15,
+  "brightness": 0.02
+}

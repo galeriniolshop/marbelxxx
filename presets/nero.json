@@ -1,0 +1,16 @@
+{
+  "palette": "nero",
+  "size": 2048,
+  "octaves": 7,
+  "scale": 7,
+  "warp_strength": 2.2,
+  "vein_count": 2,
+  "vein_sharpness": 6.0,
+  "vein_intensity": 0.95,
+  "vein_color": [240, 240, 245],
+  "crystal_intensity": 0.08,
+  "cloud_intensity": 0.1,
+  "quartz_intensity": 0.05,
+  "contrast": 1.3,
+  "brightness": -0.05
+}

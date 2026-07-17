@@ -1,0 +1,16 @@
+{
+  "palette": "onyx",
+  "size": 2048,
+  "octaves": 6,
+  "scale": 7,
+  "warp_strength": 3.2,
+  "vein_count": 4,
+  "vein_sharpness": 3.5,
+  "vein_intensity": 0.85,
+  "vein_color": [120, 180, 255],
+  "crystal_intensity": 0.3,
+  "cloud_intensity": 0.3,
+  "quartz_intensity": 0.18,
+  "contrast": 1.3,
+  "brightness": 0.0
+}

@@ -1,0 +1,16 @@
+{
+  "palette": "concrete",
+  "size": 2048,
+  "octaves": 6,
+  "scale": 8,
+  "warp_strength": 1.2,
+  "vein_count": 1,
+  "vein_sharpness": 2.0,
+  "vein_intensity": 0.3,
+  "vein_color": [90, 90, 90],
+  "crystal_intensity": 0.15,
+  "cloud_intensity": 0.35,
+  "quartz_intensity": 0.1,
+  "contrast": 1.0,
+  "brightness": 0.0
+}

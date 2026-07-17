@@ -1,0 +1,16 @@
+{
+  "palette": "emerald",
+  "size": 2048,
+  "octaves": 6,
+  "scale": 6,
+  "warp_strength": 2.5,
+  "vein_count": 4,
+  "vein_sharpness": 3.5,
+  "vein_intensity": 0.85,
+  "vein_color": [150, 255, 180],
+  "crystal_intensity": 0.3,
+  "cloud_intensity": 0.25,
+  "quartz_intensity": 0.18,
+  "contrast": 1.25,
+  "brightness": 0.0
+}

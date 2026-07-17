@@ -1,0 +1,16 @@
+{
+  "palette": "gold",
+  "size": 2048,
+  "octaves": 6,
+  "scale": 6,
+  "warp_strength": 2.5,
+  "vein_count": 4,
+  "vein_sharpness": 4.0,
+  "vein_intensity": 0.85,
+  "vein_color": [255, 220, 150],
+  "crystal_intensity": 0.3,
+  "cloud_intensity": 0.2,
+  "quartz_intensity": 0.2,
+  "contrast": 1.25,
+  "brightness": 0.02
+}

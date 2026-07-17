@@ -1,0 +1,16 @@
+{
+  "palette": "calacatta",
+  "size": 2048,
+  "octaves": 6,
+  "scale": 5,
+  "warp_strength": 2.6,
+  "vein_count": 4,
+  "vein_sharpness": 3.5,
+  "vein_intensity": 0.9,
+  "vein_color": [120, 90, 50],
+  "crystal_intensity": 0.12,
+  "cloud_intensity": 0.18,
+  "quartz_intensity": 0.1,
+  "contrast": 1.2,
+  "brightness": 0.03
+}

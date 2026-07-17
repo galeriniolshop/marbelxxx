@@ -1,0 +1,16 @@
+{
+  "palette": "panda",
+  "size": 2048,
+  "octaves": 6,
+  "scale": 6,
+  "warp_strength": 2.4,
+  "vein_count": 3,
+  "vein_sharpness": 5.0,
+  "vein_intensity": 0.9,
+  "vein_color": [15, 15, 15],
+  "crystal_intensity": 0.1,
+  "cloud_intensity": 0.12,
+  "quartz_intensity": 0.08,
+  "contrast": 1.3,
+  "brightness": 0.0
+}
